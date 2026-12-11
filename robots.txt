@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bandheartdisplay.github.io/trollheim-gnomes-save-editor/sitemap.xml
